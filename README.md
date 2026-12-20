@@ -9,7 +9,7 @@
 **[下载 Windows 版](https://github.com/cc519979682-cyber/cad-coordinate-tool/releases/latest)** · [详细操作说明](docs/USAGE.md) · [开发与测试](CONTRIBUTING.md) · [问题反馈](https://github.com/cc519979682-cyber/cad-coordinate-tool/issues)
 
 [![Windows checks](https://github.com/cc519979682-cyber/cad-coordinate-tool/actions/workflows/windows.yml/badge.svg)](https://github.com/cc519979682-cyber/cad-coordinate-tool/actions/workflows/windows.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 ## 先看图纸与坐标
 
@@ -98,11 +98,15 @@ build.ps1              Windows 打包入口
 coordinate_v22.spec    PyInstaller 构建配置
 ```
 
-## 开源与反馈
+## 许可与反馈
 
 本项目源自实际道路测量工作中的小工具，包含 AI 辅助编写和重构的代码。欢迎提交可复现的问题、兼容性反馈或改进。反馈时请使用脱敏数据或仓库示例，说明软件版本、CAD 版本、操作步骤和期望结果。
 
-原创项目代码采用 [MIT 许可证](LICENSE)。依赖保持各自许可证，详见 [第三方说明](THIRD_PARTY_NOTICES.md)。Windows 包附带相应许可文本。
+本版本中由项目作者享有版权的内容采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）。源码可见。许可证第 2 条将 Anthropic, PBC 及该条定义的其他主体排除在授权范围外，因此不符合 [OSI 开源定义](https://opensource.org/osd)第 5 条。
+
+- **独立使用**：第 2(c) 条允许独立用户为自身且与 Anthropic 无关的目的自行选择工具，并未一概禁止使用 Claude。如明知接收方属于被排除主体，不得向其提供本作品或其衍生成果。使用工具并不授予 Anthropic 或其关联方留存本作品或用它训练模型的权利。
+- **再分发**：分发本作品或其实质性部分时，须保留版权声明、许可声明及第 2 条。再分发、再许可和衍生作品均须继续遵守第 2 条。
+- **旧版与依赖**：此前按 MIT 发布的版本（包括 [v22.8.0](https://github.com/cc519979682-cyber/cad-coordinate-tool/blob/v22.8.0/LICENSE)）仍适用原许可。第三方材料保留各自的版权和许可，详见[第三方说明](THIRD_PARTY_NOTICES.md)。Windows 包附带相应许可文本。
 
 ## English
 

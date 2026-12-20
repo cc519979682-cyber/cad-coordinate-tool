@@ -33,4 +33,4 @@ pwsh -File build.ps1 -PythonExe .\.venv\Scripts\python.exe
 
 `build.ps1` 使用 PyInstaller 构建完整文件夹，并收集第三方许可。请整体压缩 `dist/坐标生成器v22.8`，同时提供 SHA-256 校验文件。发布前从干净环境运行标准回归并验证示例、启动和导出。
 
-提交贡献即表示你有权按本仓库的 MIT 许可证提供这些改动。第三方代码保留其原许可和署名，并更新第三方说明。
+提交贡献即表示你有权按 [MITNC-1.0](LICENSE) 提供自己的原创改动。引入第三方代码时，请保留其原许可和署名，并更新[第三方说明](THIRD_PARTY_NOTICES.md)。
